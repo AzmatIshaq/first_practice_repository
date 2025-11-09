@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tutorial Library</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <h1>Tutorial Library</h1>
+      <p>
+        Browse our curated collection of PDF tutorials. Each guide is paired with a helpful
+        summary so you can quickly find the resource you need.
+      </p>
+      <form class="search" role="search">
+        <label for="tutorial-search" class="sr-only">Search tutorials</label>
+        <input id="tutorial-search" type="search" placeholder="Search by title or topic" />
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="tutorial-grid" aria-label="PDF tutorials">
+      <article class="tutorial-card" data-title="html" data-topic="web development">
+        <a href="pdfs/html-basics.pdf" class="tutorial-card__link">
+          <figure>
+            <img src="assets/img/html-basics.svg" alt="HTML basics tutorial cover" loading="lazy" />
+            <figcaption>
+              <h2>HTML Basics</h2>
+              <p>Learn the structure of webpages with a practical introduction to HTML elements.</p>
+            </figcaption>
+          </figure>
+        </a>
+        <dl class="tutorial-meta">
+          <div>
+            <dt>Length</dt>
+            <dd>14 pages</dd>
+          </div>
+          <div>
+            <dt>Level</dt>
+            <dd>Beginner</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="tutorial-card" data-title="css flexbox" data-topic="design">
+        <a href="pdfs/css-layouts.pdf" class="tutorial-card__link">
+          <figure>
+            <img src="assets/img/css-layouts.svg" alt="CSS layouts tutorial cover" loading="lazy" />
+            <figcaption>
+              <h2>Modern CSS Layouts</h2>
+              <p>Master flexible box and grid layout techniques with real-world examples.</p>
+            </figcaption>
+          </figure>
+        </a>
+        <dl class="tutorial-meta">
+          <div>
+            <dt>Length</dt>
+            <dd>22 pages</dd>
+          </div>
+          <div>
+            <dt>Level</dt>
+            <dd>Intermediate</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="tutorial-card" data-title="javascript components" data-topic="web development">
+        <a href="pdfs/javascript-components.pdf" class="tutorial-card__link">
+          <figure>
+            <img src="assets/img/javascript-components.svg" alt="JavaScript components tutorial cover" loading="lazy" />
+            <figcaption>
+              <h2>Reusable JavaScript Components</h2>
+              <p>Build interactive widgets with vanilla JavaScript and progressive enhancement.</p>
+            </figcaption>
+          </figure>
+        </a>
+        <dl class="tutorial-meta">
+          <div>
+            <dt>Length</dt>
+            <dd>18 pages</dd>
+          </div>
+          <div>
+            <dt>Level</dt>
+            <dd>Intermediate</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="tutorial-card" data-title="design systems" data-topic="design">
+        <a href="pdfs/design-systems.pdf" class="tutorial-card__link">
+          <figure>
+            <img src="assets/img/design-systems.svg" alt="Design systems tutorial cover" loading="lazy" />
+            <figcaption>
+              <h2>Design Systems Primer</h2>
+              <p>Create consistent product experiences with tokens, patterns, and documentation.</p>
+            </figcaption>
+          </figure>
+        </a>
+        <dl class="tutorial-meta">
+          <div>
+            <dt>Length</dt>
+            <dd>26 pages</dd>
+          </div>
+          <div>
+            <dt>Level</dt>
+            <dd>Advanced</dd>
+          </div>
+        </dl>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Looking to add more resources? Drop your PDF into the <code>pdfs</code> folder and update the
+      HTML to include the thumbnail and description.
+    </p>
+  </footer>
+
+  <script src="assets/js/search.js"></script>
+</body>
+</html>

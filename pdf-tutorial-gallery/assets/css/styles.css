@@ -1,0 +1,175 @@
+:root {
+  --background: #f3f5f9;
+  --surface: #ffffff;
+  --primary: #2d5fff;
+  --text: #1a1f36;
+  --muted: #5f6b8a;
+  --border: #e0e6f0;
+  --shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f172a, #1d4ed8);
+  color: #fff;
+  padding: clamp(4rem, 7vw, 7rem) clamp(1.5rem, 6vw, 8rem);
+}
+
+.hero__content {
+  max-width: 60rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.search input[type='search'] {
+  width: min(100%, 28rem);
+  padding: 0.85rem 1.1rem;
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.search input[type='search']:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(45, 95, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+main {
+  padding: clamp(2.5rem, 6vw, 4rem) clamp(1.5rem, 7vw, 6rem);
+}
+
+.tutorial-grid {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.tutorial-card {
+  background: var(--surface);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tutorial-card:hover,
+.tutorial-card:focus-within {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.14);
+}
+
+.tutorial-card figure {
+  margin: 0;
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem 1.5rem 0;
+}
+
+.tutorial-card img {
+  border-radius: 1rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e2e8f0;
+}
+
+.tutorial-card h2 {
+  font-size: 1.25rem;
+  margin: 0;
+  color: var(--text);
+}
+
+.tutorial-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.tutorial-card__link {
+  text-decoration: none;
+  color: inherit;
+  flex: 1;
+}
+
+.tutorial-meta {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.25rem 1.75rem 1.5rem;
+  margin: 0;
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+}
+
+.tutorial-meta div {
+  display: grid;
+  gap: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.tutorial-meta dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--text);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.site-footer {
+  padding: 2rem 1.5rem 3rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
